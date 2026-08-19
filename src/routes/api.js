@@ -4,6 +4,7 @@ const epocasController = require('../controllers/epocasController');
 const treinadoresController = require('../controllers/treinadoresController');
 const epocasTreinadorController = require('../controllers/epocasTreinadorController');
 const jogadoresController = require('../controllers/jogadoresController');
+const homeController = require('../controllers/homeController');
 
 
 
@@ -16,5 +17,6 @@ apiRoutes.get('/treinadores/:id/epocas', epocasTreinadorController.getEpocasTrei
 apiRoutes.get('/treinadores/:id/epocas/:epoca_id', epocasTreinadorController.getEpocaTreinadorDetalhe);
 apiRoutes.get('/jogadores', jogadoresController.getJogadores);
 apiRoutes.get('/jogadores/:id', jogadoresController.getJogador);
+apiRoutes.get('/home', homeController.getEstatisticasGlobais);
 
 module.exports = apiRoutes;
